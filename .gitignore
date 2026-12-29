@@ -1,0 +1,25 @@
+# Local environment files and credentials
+.env
+.env.*
+.streamlit/secrets.toml
+.streamlit/credentials.toml
+
+# Virtual environments and Python-generated files
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test, type-checker, and linter caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build and distribution output
+build/
+dist/
+*.egg-info/

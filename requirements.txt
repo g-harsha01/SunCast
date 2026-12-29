@@ -1,0 +1,4 @@
+requests>=2.31,<3
+streamlit>=1.30,<2
+plotly>=5.18,<7
+openai>=1.68,<3  # OpenAI-compatible HTTP client for Groq
